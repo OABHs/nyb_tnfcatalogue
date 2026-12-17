@@ -1,0 +1,11 @@
+{
+  "author" : "anybird",
+  "description" : "In-Game Tiles & Furniture Catalogue!",
+  "friendlyName" : "Tiles & Furniture 1.0",
+  "name" : "nyb_tnfcatalogue",
+  "priority" : -999,
+  "version" : "1.0",
+  "scripts" : {
+    "postLoad" : [ "/scripts/nyb_tnfcatalogue/nyb_tnfcatalogue_postload.lua" ]
+  }
+}

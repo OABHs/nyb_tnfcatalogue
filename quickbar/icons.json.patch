@@ -1,0 +1,11 @@
+[
+  {
+    "op": "add",
+    "path": "/items/nyb_tnfcatalogue",
+    "value": {
+      "label": "Tiles & Furniture",
+      "icon": "/interface/nyb_tnfcatalogue/sprite/qbicon.png",
+      "action": [ "pane", "/interface/nyb_tnfcatalogue/nyb_tnfcatalogue.config" ]
+    }
+  }
+]
